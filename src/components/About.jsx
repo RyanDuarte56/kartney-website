@@ -1,46 +1,59 @@
 import React from 'react';
-import { GraduationCap, Award, HeartHandshake } from 'lucide-react';
+import { GraduationCap, Briefcase, Award, Medal } from 'lucide-react';
 import './About.css';
 
 const About = () => {
   return (
     <section id="sobre" className="section section-bg-light about">
-      <div className="container about-container">
-        <div className="about-image">
-          <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?q=80&w=2070&auto=format&fit=crop" alt="Dr. Kartney Sarmento no consultório" />
-        </div>
+      <div className="container about-container reveal">
+        {/* Foto removida conforme solicitado */}
+        
         <div className="about-content">
-          <h2 className="section-title text-left">Sobre o Médico</h2>
-          <p className="about-text">
-            Eu sou o <strong>Dr. Francisco Kartney Sarmento Pedrosa</strong>. 
-            Com um olhar sempre focado no paciente como um todo, minha missão é proporcionar 
-            um atendimento que une rigor científico e acolhimento humano. Cada paciente 
-            traz uma história única que merece ser ouvida com atenção.
+          <span className="subtitle">Excelência e Cuidado Especializado</span>
+          <h2 className="section-title text-left">Dr. Francisco Kartney Sarmento</h2>
+          <p className="about-lead">
+            Ortopedista e Traumatologista focado em oferecer um atendimento humanizado, 
+            unindo vasta experiência prática à constante atualização científica para 
+            proporcionar a melhor recuperação aos seus pacientes.
           </p>
           
-          <ul className="about-credentials">
-            <li>
-              <div className="icon-box"><GraduationCap size={24} /></div>
-              <div>
-                <strong>Formação Acadêmica</strong>
-                <span>Graduação em Medicina</span>
+          <div className="highlights-grid">
+            <div className="highlight-item">
+              <div className="highlight-icon"><GraduationCap size={24} /></div>
+              <div className="highlight-text">
+                <h3>Formação Acadêmica</h3>
+                <p>Graduação pela UFPB, Residência no IJF (Fortaleza) e Subespecialização em Cirurgia de Joelho pelo ITORK (Recife).</p>
               </div>
-            </li>
-            <li>
-              <div className="icon-box"><Award size={24} /></div>
-              <div>
-                <strong>Especialização</strong>
-                <span>Residência Médica em Ortopedia e Traumatologia</span>
+            </div>
+
+            <div className="highlight-item">
+              <div className="highlight-icon"><Briefcase size={24} /></div>
+              <div className="highlight-text">
+                <h3>Vasta Experiência</h3>
+                <p>Preceptor em residências médicas e médico atuante no Hospital Unimed (JP) e em hospitais públicos de referência.</p>
               </div>
-            </li>
-            <li>
-              <div className="icon-box"><HeartHandshake size={24} /></div>
-              <div>
-                <strong>Abordagem</strong>
-                <span>Atendimento integral, escuta ativa e tratamento personalizado baseado em evidências.</span>
+            </div>
+
+            <div className="highlight-item">
+              <div className="highlight-icon"><Award size={24} /></div>
+              <div className="highlight-text">
+                <h3>Especialidades</h3>
+                <p>Especialista em Traumato-ortopedia e Cirurgia de Joelho com foco em técnicas minimamente invasivas.</p>
               </div>
-            </li>
-          </ul>
+            </div>
+          </div>
+
+          <div className="societies-minimal">
+            <div className="societies-title">
+              <Medal size={16} /> Membro Titular:
+            </div>
+            <div className="tag-cloud">
+              <span className="tag-simple">SBOT</span>
+              <span className="tag-simple">SBTO</span>
+              <span className="tag-simple">SBRATE</span>
+              <span className="tag-simple">AMB</span>
+            </div>
+          </div>
         </div>
       </div>
     </section>

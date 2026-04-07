@@ -21,7 +21,7 @@ const Header = () => {
         </nav>
 
         <div className="header-actions">
-          <a href="#agendamento" className="btn btn-outline">
+          <a href="#contato" className="btn btn-outline">
             <Calendar size={18} /> Agendar
           </a>
           <button className="menu-btn">

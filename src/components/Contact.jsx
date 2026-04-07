@@ -3,11 +3,23 @@ import { MessageCircle, MapPin, Mail, PhoneCall } from 'lucide-react';
 import './Contact.css';
 
 const Contact = () => {
+  const handleSubmit = (e) => {
+    e.preventDefault();
+    const name = document.getElementById('name').value;
+    const email = document.getElementById('email').value;
+    const message = document.getElementById('message').value;
+
+    const phoneNumber = '5583991052050';
+    const text = `*Nova mensagem do site*%0A%0A*Nome:* ${name}%0A*E-mail:* ${email}%0A*Mensagem:* ${message}`;
+    
+    window.open(`https://wa.me/${phoneNumber}?text=${text}`, '_blank');
+  };
+
   return (
     <section id="contato" className="section contact">
       <div className="container">
         <div className="contact-wrapper">
-          <div className="contact-info">
+          <div className="contact-info reveal">
             <h2 className="section-title text-left" style={{ color: 'var(--white)' }}>Agende sua Consulta</h2>
             <p className="contact-desc">
               Estamos prontos para atender você com o cuidado que você merece. 
@@ -57,9 +69,9 @@ const Contact = () => {
             </div>
           </div>
           
-          <div className="contact-form-container">
+          <div className="contact-form-container reveal">
             <h3 className="form-title">Envie uma Mensagem</h3>
-            <form className="contact-form">
+            <form className="contact-form" onSubmit={handleSubmit}>
               <div className="form-group">
                 <label htmlFor="name">Nome Completo</label>
                 <input type="text" id="name" placeholder="Digite seu nome" required />
@@ -75,7 +87,7 @@ const Contact = () => {
                 <textarea id="message" rows="4" placeholder="Escreva sua mensagem aqui..." required></textarea>
               </div>
               
-              <button type="button" className="btn btn-primary form-submit">
+              <button type="submit" className="btn btn-primary form-submit">
                 Enviar Mensagem
               </button>
             </form>

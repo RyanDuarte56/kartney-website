@@ -18,9 +18,9 @@ const Services = () => {
     },
     {
       id: 3,
-      icon: <HeartPulse size={40} />,
-      title: "Check-up Especializado",
-      description: "Bateria de exames indicada de acordo com a sua idade e histórico familiar para prevenção."
+      icon: <Activity size={40} />,
+      title: "Cirurgia do Joelho",
+      description: "Subespecialização em técnicas avançadas e artroscopia para tratamento de lesões complexas do joelho."
     },
     {
       id: 4,
@@ -35,7 +35,7 @@ const Services = () => {
       <div className="container">
         <h2 className="section-title">Como Posso Ajudar Você</h2>
         
-        <div className="services-grid">
+        <div className="services-grid reveal">
           {services.map(service => (
             <div key={service.id} className="service-card">
               <div className="service-icon">{service.icon}</div>

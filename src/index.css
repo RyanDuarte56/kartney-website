@@ -3,7 +3,7 @@
   /* Paleta de Cores: Área Médica (Azul Marinho, Suave e Branco) */
   --primary: #1E3A8A;     /* Azul Escuro (Confiança) */
   --primary-hover: #1e3a8add; /* Hover do azul */
-  --secondary: #3B82F6;   /* Azul Médio (Destalhes) */
+  --secondary: #3B82F6;   /* Azul Médio (Detalhes) */
   --bg-light: #F8FAFC;    /* Fundo suave / Quase branco */
   --text-dark: #1E293B;   /* Texto principal */
   --text-light: #64748B;  /* Texto secundário */
@@ -120,4 +120,23 @@ ul {
 .btn-outline:hover {
   background-color: var(--primary);
   color: var(--white);
+}
+
+/* Scroll Animations */
+.reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.8s cubic-bezier(0.5, 0, 0, 1);
+  visibility: hidden;
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+  visibility: visible;
+}
+
+/* Initial section should be visible or have a shorter delay */
+.hero .reveal {
+  transition-delay: 0.2s;
 }

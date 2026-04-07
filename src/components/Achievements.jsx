@@ -4,16 +4,15 @@ import './Achievements.css';
 
 const Achievements = () => {
   const stats = [
-    { id: 1, icon: <Clock size={32} />, number: '10+', label: 'Anos de Experiência' },
-    { id: 2, icon: <Users size={32} />, number: '5.000+', label: 'Pacientes Atendidos' },
-    { id: 3, icon: <ThumbsUp size={32} />, number: '99%', label: 'Satisfação' },
-    { id: 4, icon: <Medal size={32} />, number: '15+', label: 'Certificações' },
+    { id: 1, icon: <Clock size={32} />, number: '20+', label: 'Anos de Experiência' },
+    { id: 2, icon: <Users size={32} />, number: '20.000+', label: 'Pacientes Atendidos' },
+    { id: 4, icon: <Medal size={32} />, number: 'Membro Titular SBOT', label: 'Especialista Registrado' },
   ];
 
   return (
     <section id="diferenciais" className="section achievements">
       <div className="container">
-        <div className="achievements-grid">
+        <div className="achievements-grid reveal">
           {stats.map(stat => (
             <div key={stat.id} className="stat-card">
               <div className="stat-icon">{stat.icon}</div>
